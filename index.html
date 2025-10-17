@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 30px;
+       } 
+       .logo-parent{
+            width: 10%;
+       }
+       .navbar-links{
+        width: 70%;
+        display: flex;
+        justify-content: space-evenly;
+       }
+       .navbar-links a{
+            color: blue;
+            text-decoration: none;
+            font-size: 1.3rem;
+       }
+       .lets-talk{
+        background-color: black;
+        color: white;
+        padding: 10px;
+        width: 8%;
+        text-decoration: none;
+        text-align: center;
+        border-radius: 25px;
+       }
+       .lets-talk:hover{
+        background-color: white;
+        color: black;
+        border: 1px solid black;
+       }
+       .web-developer-container{
+        font-family: sans-serif;
+        background-color: #00ffff22;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding:2% 5%;
+       }
+       .web-developer{
+        width: 40%;
+       }
+       .web-developer h1{
+        font-size: 2.3rem;
+       }
+       .web-developer p{
+        text-align: justify;
+       }
+       .my-profile{
+        width: 40%;
+       }
+       .web-developer-links a{
+        background-color:cadetblue;
+        color: white;
+        padding: 10px 15px;
+        text-decoration: none;
+        border-radius: 25px; 
+        margin:0px 10px ;
+       }
+       .web-developer-links a:hover{
+        background-color: black;
+        color: white;
+       }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="" class="logo-parent">
+            <img src="data:image/png;base64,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" width="80px" height="80px" alt="">
+        </a>
+        <div class="navbar-links">
+            <a href="">Home</a>
+            <a href="">About Us</a>
+            <a href="">Services</a>
+            <a href="">Skill</a>
+            <a href="">Work</a>
+            <a href="">Pricing</a>
+            <a href="">Testimonial</a>
+        </div>
+        <a href="" class="lets-talk">Lets Talk</a>
+    </nav>
+
+    <div class="web-developer-container">
+        <div class="web-developer">
+            <h1>Hey! I am a web developer</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, totam magnam est eligendi vitae illo ex, commodi ad</p>
+            <div class="web-developer-links">
+                <a href="">LEARN MORE</a>
+                <a href="">HIRE ME</a>
+            </div>
+        </div>
+        <img class="my-profile" src="https://live.designtocodes.com/OnePage/NextGenAppsPro/assets/images/Hero_right_img.png" alt="">
+    </div>
+
+</body>
+
+</html>
